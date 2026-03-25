@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>河地七大不可思议 - 个人中心</title>
+    <link rel="stylesheet" href="../css/common/global.css">
+    <link rel="stylesheet" href="../css/pages/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>?</text></svg>">
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><a href="../index.html"><i class="fas fa-ghost"></i> 河地七大不可思议</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link"><i class="fas fa-book"></i> 官方故事</a></li>
+                <li><a href="../pages/community.html" class="nav-link"><i class="fas fa-comments"></i> 社区讨论</a></li>
+                <li><a href="../pages/featured.html" class="nav-link"><i class="fas fa-star"></i> 精选投稿</a></li>
+                <li><a href="../pages/submit.html" class="nav-link"><i class="fas fa-pen"></i> 我要投稿</a></li>
+                <li><a href="../pages/profile.html" class="nav-link active"><i class="fas fa-user"></i> 个人中心</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 网站横幅 -->
+    <header class="site-banner">
+        <div class="banner-content">
+            <h2>个人中心（正在开发……）</h2>
+            <p>管理你的个人信息、投稿和社区活动</p>
+            <div class="banner-stats">
+                <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">我的投稿</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">我的帖子</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">社区积分</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1</span>
+                    <span class="stat-label">徽章</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <section id="profile-section" class="content-section">
+            <div class="section-header">
+                <h2><i class="fas fa-user"></i> 个人中心</h2>
+                <p class="section-subtitle">管理你的个人信息和活动记录</p>
+            </div>
+            
+            <div class="profile-container">
+                <div class="profile-sidebar">
+                    <div class="user-card">
+                        <div class="user-avatar-editor">
+                            <div class="avatar-preview" id="avatar-preview">?</div>
+                            <button class="change-avatar" id="change-avatar-btn">更换头像</button>
+                            <input type="file" id="avatar-upload" accept="image/*" style="display: none;">
+                        </div>
+                        <div class="user-info">
+                            <h3 class="user-name" id="display-name">访客用户</h3>
+                            <p class="user-id">ID: guest_2026</p>
+                            <p class="user-bio" id="display-bio">暂无个人简介</p>
+                            <div class="user-stats">
+                                <div class="user-stat">
+                                    <span class="stat-value">0</span>
+                                    <span class="stat-label">投稿</span>
+                                </div>
+                                <div class="user-stat">
+                                    <span class="stat-value">0</span>
+                                    <span class="stat-label">帖子</span>
+                                </div>
+                                <div class="user-stat">
+                                    <span class="stat-value">0</span>
+                                    <span class="stat-label">获赞</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-menu">
+                        <a href="#personal-info" class="menu-item active" data-tab="personal-info"><i class="fas fa-user-circle"></i> 个人信息</a>
+                        <a href="#my-stories" class="menu-item" data-tab="my-stories"><i class="fas fa-book"></i> 我的投稿</a>
+                        <a href="#my-posts" class="menu-item" data-tab="my-posts"><i class="fas fa-comment"></i> 我的帖子</a>
+                        <a href="#my-activity" class="menu-item" data-tab="my-activity"><i class="fas fa-history"></i> 我的活动</a>
+                        <a href="#achievements" class="menu-item" data-tab="achievements"><i class="fas fa-trophy"></i> 成就徽章</a>
+                        <a href="#account-settings" class="menu-item" data-tab="account-settings"><i class="fas fa-cog"></i> 账户设置</a>
+                    </div>
+                    
+                    <div class="quick-stats">
+                        <h4><i class="fas fa-chart-line"></i> 本周活跃度</h4>
+                        <div class="activity-meter">
+                            <div class="meter-fill" style="width: 20%;"></div>
+                        </div>
+                        <p>活跃度：20%</p>
+                        <a href="community.html" class="activity-link">去社区发帖提升活跃度</a>
+                    </div>
+                </div>
+                
+                <div class="profile-main">
+                    <!-- 个人信息标签页 -->
+                    <div class="profile-tab active" id="personal-info-tab">
+                        <div class="profile-section">
+                            <h3><i class="fas fa-id-card"></i> 个人信息设置</h3>
+                            <form class="profile-form" id="profile-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="nickname">昵称 *</label>
+                                        <input type="text" id="nickname" placeholder="输入你的昵称" value="访客用户" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">邮箱 *</label>
+                                        <input type="email" id="email" placeholder="用于接收通知" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="bio">个人简介</label>
+                                    <textarea id="bio" rows="3" placeholder="介绍一下你自己，比如：校园怪谈爱好者，喜欢探索神秘现象..."></textarea>
+                                    <div class="form-hint">简短介绍自己，让社区成员更好地了解你</div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>兴趣标签</label>
+                                    <div class="interest-tags">
+                                        <span class="interest-tag">校园怪谈 <i class="fas fa-times"></i></span>
+                                        <span class="interest-tag">超自然现象 <i class="fas fa-times"></i></span>
+                                        <input type="text" class="add-interest" placeholder="添加兴趣标签" id="add-interest-input">
+                                        <button type="button" class="add-interest-btn" id="add-interest-btn">添加</button>
+                                    </div>
+                                    <div class="form-hint">添加兴趣标签，系统会为你推荐相关内容</div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>隐私设置</label>
+                                    <div class="privacy-options">
+                                        <label class="privacy-option">
+                                            <input type="radio" name="privacy" value="public" checked> 公开个人资料
+                                        </label>
+                                        <label class="privacy-option">
+                                            <input type="radio" name="privacy" value="community"> 仅社区成员可见
+                                        </label>
+                                        <label class="privacy-option">
+                                            <input type="radio" name="privacy" value="private"> 私密
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="cancel-btn" id="cancel-profile">取消</button>
+                                    <button type="submit" class="save-btn">保存更改</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <!-- 我的投稿标签页 -->
+                    <div class="profile-tab" id="my-stories-tab">
+                        <div class="profile-section">
+                            <h3><i class="fas fa-book"></i> 我的投稿</h3>
+                            <div class="tab-header">
+                                <div class="tab-filter">
+                                    <button class="filter-btn active">全部投稿</button>
+                                    <button class="filter-btn">审核中</button>
+                                    <button class="filter-btn">已发布</button>
+                                    <button class="filter-btn">被拒绝</button>
+                                </div>
+                                <a href="submit.html" class="new-story-btn"><i class="fas fa-plus"></i> 新建投稿</a>
+                            </div>
+                            
+                            <div class="my-stories-list">
+                                <div class="empty-state">
+                                    <i class="fas fa-book-open"></i>
+                                    <h4>你还没有投稿</h4>
+                                    <p>分享你的校园神秘经历，让更多人看到你的故事</p>
+                                    <a href="submit.html" class="cta-btn">去投稿</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 我的帖子标签页 -->
+                    <div class="profile-tab" id="my-posts-tab">
+                        <div class="profile-section">
+                            <h3><i class="fas fa-comment"></i> 我的帖子</h3>
+                            <div class="tab-header">
+                                <div class="tab-filter">
+                                    <button class="filter-btn active">全部帖子</button>
+                                    <button class="filter-btn">热门帖子</button>
+                                    <button class="filter-btn">最新回复</button>
+                                </div>
+                                <a href="community.html" class="new-post-btn"><i class="fas fa-plus"></i> 发新帖</a>
+                            </div>
+                            
+                            <div class="my-posts-list">
+                                <div class="empty-state">
+                                    <i class="fas fa-comments"></i>
+                                    <h4>你还没有发布帖子</h4>
+                                    <p>去社区分享你的想法，参与讨论吧</p>
+                                    <a href="community.html" class="cta-btn">去社区发帖</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 我的活动标签页 -->
+                    <div class="profile-tab" id="my-activity-tab">
+                        <div class="profile-section">
+                            <h3><i class="fas fa-history"></i> 我的活动记录</h3>
+                            <div class="activity-stats">
+                                <div class="stats-grid">
+                                    <div class="stat-card">
+                                        <div class="stat-icon"><i class="far fa-eye"></i></div>
+                                        <div class="stat-content">
+                                            <span class="stat-number">0</span>
+                                            <span class="stat-label">总浏览</span>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card">
+                                        <div class="stat-icon"><i class="far fa-thumbs-up"></i></div>
+                                        <div class="stat-content">
+                                            <span class="stat-number">0</span>
+                                            <span class="stat-label">获赞数</span>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card">
+                                        <div class="stat-icon"><i class="far fa-comment"></i></div>
+                                        <div class="stat-content">
+                                            <span class="stat-number">0</span>
+                                            <span class="stat-label">评论数</span>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card">
+                                        <div class="stat-icon"><i class="fas fa-star"></i></div>
+                                        <div class="stat-content">
+                                            <span class="stat-number">0</span>
+                                            <span class="stat-label">社区积分</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="activity-chart">
+                                    <h4>近期活动趋势</h4>
+                                    <div class="chart-placeholder">? 活动趋势图表区域</div>
+                                </div>
+                            </div>
+                            
+                            <div class="recent-activity">
+                                <h4>最近活动</h4>
+                                <div class="activity-list">
+                                    <div class="activity-item">
+                                        <i class="fas fa-user-clock"></i>
+                                        <div class="activity-content">
+                                            <p>你还没有任何活动记录</p>
+                                            <span class="activity-time">--</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 成就徽章标签页 -->
+                    <div class="profile-tab" id="achievements-tab">
+                        <div class="profile-section">
+                            <h3><i class="fas fa-trophy"></i> 成就徽章</h3>
+                            <div class="badges-header">
+                                <div class="badges-summary">
+                                    <span class="badges-count">1/15</span>
+                                    <span class="badges-label">已获得徽章</span>
+                                </div>
+                                <div class="progress-summary">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 7%;"></div>
+                                    </div>
+                                    <span>收集进度：7%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="badges-container">
+                                <h4>已获得徽章</h4>
+                                <div class="badges-list">
+                                    <div class="badge earned">
+                                        <div class="badge-icon">?</div>
+                                        <div class="badge-info">
+                                            <h5>社区新人</h5>
+                                            <p>加入河地大怪谈社区</p>
+                                            <span class="badge-date">2026-03-20 获得</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4>待获得徽章</h4>
+                                <div class="badges-list">
+                                    <div class="badge locked">
+                                        <div class="badge-icon">?</div>
+                                        <div class="badge-info">
+                                            <h5>首次投稿</h5>
+                                            <p>发表第一篇投稿故事</p>
+                                            <span class="badge-progress">进度：0/1</span>
+                                        </div>
+                                    </div>
+                                    <div class="badge locked">
+                                        <div class="badge-icon">?</div>
+                                        <div class="badge-info">
+                                            <h5>社区之声</h5>
+                                            <p>发表第一个社区帖子</p>
+                                            <span class="badge-progress">进度：0/1</span>
+                                        </div>
+                                    </div>
+                                    <div class="badge locked">
+                                        <div class="badge-icon">?</div>
+                                        <div class="badge-info">
+                                            <h5>热门作者</h5>
+                                            <p>投稿获得100+阅读</p>
+                                            <span class="badge-progress">进度：0/100</span>
+                                        </div>
+                                    </div>
+                                    <div class="badge locked">
+                                        <div class="badge-icon">?</div>
+                                        <div class="badge-info">
+                                            <h5>月度冠军</h5>
+                                            <p>赢得月度投稿竞赛</p>
+                                            <span class="badge-progress">尚未参赛</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 账户设置标签页 -->
+                    <div class="profile-tab" id="account-settings-tab">
+                        <div class="profile-section">
+                            <h3><i class="fas fa-cog"></i> 账户设置</h3>
+                            <form class="settings-form" id="settings-form">
+                                <div class="form-group">
+                                    <label for="current-password">当前密码</label>
+                                    <input type="password" id="current-password" placeholder="输入当前密码">
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="new-password">新密码</label>
+                                        <input type="password" id="new-password" placeholder="输入新密码">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="confirm-password">确认新密码</label>
+                                        <input type="password" id="confirm-password" placeholder="再次输入新密码">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>通知设置</label>
+                                    <div class="notification-options">
+                                        <label class="notification-option">
+                                            <input type="checkbox" checked> 投稿审核结果通知
+                                        </label>
+                                        <label class="notification-option">
+                                            <input type="checkbox" checked> 帖子回复通知
+                                        </label>
+                                        <label class="notification-option">
+                                            <input type="checkbox" checked> 社区活动通知
+                                        </label>
+                                        <label class="notification-option">
+                                            <input type="checkbox"> 营销推广信息
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>账户操作</label>
+                                    <div class="account-actions">
+                                        <button type="button" class="action-btn export-btn"><i class="fas fa-download"></i> 导出我的数据</button>
+                                        <button type="button" class="action-btn delete-btn"><i class="fas fa-trash-alt"></i> 删除账户</button>
+                                    </div>
+                                    <div class="form-hint warning">删除账户将永久删除所有数据，此操作不可撤销</div>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="cancel-btn">取消</button>
+                                    <button type="submit" class="save-btn">保存设置</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-ghost"></i> 河地七大不可思议</h3>
+                <p>探索校园阴影中的秘密，分享你的神秘经历。</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-qq"></i></a>
+                    <a href="#"><i class="fab fa-weibo"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>社区板块</h3>
+                <ul>
+                    <li><a href="../index.html">官方故事</a></li>
+                    <li><a href="../pages/community.html">社区讨论</a></li>
+                    <li><a href="../pages/featured.html">精选投稿</a></li>
+                    <li><a href="../pages/submit.html">我要投稿</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>帮助与支持</h3>
+                <ul>
+                    <li><a href="#">社区规则</a></li>
+                    <li><a href="../pages/submit.html">投稿指南</a></li>
+                    <li><a href="#">常见问题</a></li>
+                    <li><a href="#">联系我们</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>河地大校园怪谈社区 | 本网站内容部分为虚构创作 | ? 2026 丙午马年</p>
+            <p class="disclaimer">注意：本网站旨在娱乐和社区交流，请理性看待超自然现象。<s>如有雷同，请尽快就医。</s></p>
+        </div>
+    </footer>
+
+    <!-- 保存成功提示 -->
+    <div id="save-success" class="toast hidden">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span>个人信息已保存！</span>
+        </div>
+    </div>
+
+    <script src="../js/utils/utils.js"></script>
+    <script src="../js/common/global.js"></script>
+    <script src="../js/pages/profile.js"></script>
+</body>
+</html>

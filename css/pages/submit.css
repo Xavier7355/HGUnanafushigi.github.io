@@ -1,0 +1,50 @@
+/* ===============================
+   投稿页专用样式
+   =============================== */
+
+.submit-container {
+    display: flex;
+    gap: var(--spacing-xl);
+    flex-wrap: wrap;
+}
+.submit-guide {
+    flex: 0 0 300px;
+}
+.submit-form {
+    flex: 1;
+    min-width: 300px;
+}
+.guide-list {
+    list-style: none;
+    margin-bottom: var(--spacing-lg);
+}
+.guide-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--color-border);
+}
+.success-stories, .monthly-contest {
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-md);
+    background-color: var(--color-bg-light);
+    border-radius: var(--border-radius);
+}
+.case-example {
+    background-color: var(--color-bg-lighter);
+    padding: var(--spacing-sm);
+    border-radius: var(--border-radius);
+    margin-top: var(--spacing-sm);
+}
+.preview-modal-content {
+    max-width: 800px;
+}
+
+/* 响应式调整 */
+@media (max-width: 992px) {
+    .submit-container {
+        flex-direction: column;
+    }
+    .submit-guide {
+        flex: none;
+        width: 100%;
+    }
+}

@@ -1,0 +1,286 @@
+/* ===============================
+   个人中心页专用样式
+   =============================== */
+
+.profile-container {
+    display: flex;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+}
+.profile-sidebar {
+    flex: 0 0 280px;
+}
+.profile-main {
+    flex: 1;
+    min-width: 300px;
+}
+.user-card {
+    text-align: center;
+    padding: var(--spacing-lg);
+}
+.user-avatar-editor {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto var(--spacing-md);
+}
+.avatar-preview {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    font-weight: bold;
+}
+.change-avatar {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.8rem;
+    border-radius: 20px;
+}
+.user-name {
+    font-size: 1.6rem;
+    margin-bottom: 0.3rem;
+}
+.user-id, .user-bio {
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-sm);
+}
+.user-stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--color-border);
+}
+.user-stat {
+    display: flex;
+    flex-direction: column;
+}
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+}
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: var(--spacing-md);
+}
+.menu-item {
+    padding: 0.8rem 1rem;
+    border-radius: var(--border-radius);
+    color: var(--color-text);
+    background-color: var(--color-bg-light);
+    border-left: 4px solid transparent;
+}
+.menu-item.active, .menu-item:hover {
+    background-color: var(--color-bg-lighter);
+    border-left-color: var(--color-primary);
+    text-decoration: none;
+}
+.quick-stats {
+    padding: var(--spacing-md);
+    background-color: var(--color-bg-light);
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+.activity-meter {
+    height: 10px;
+    background-color: var(--color-bg-lighter);
+    border-radius: 5px;
+    margin: var(--spacing-sm) 0;
+    overflow: hidden;
+}
+.meter-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    border-radius: 5px;
+}
+.activity-link {
+    display: inline-block;
+    margin-top: var(--spacing-sm);
+}
+
+/* 标签页内容 */
+.profile-tab {
+    display: none;
+}
+.profile-tab.active {
+    display: block;
+}
+.tab-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    background-color: var(--color-bg-lighter);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--color-primary);
+}
+.activity-chart, .chart-placeholder {
+    height: 200px;
+    background-color: var(--color-bg-lighter);
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-lg);
+}
+.activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+.activity-time {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+}
+
+/* 成就徽章 */
+.badges-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--color-border);
+}
+.badges-count {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+.progress-bar {
+    height: 8px;
+    width: 150px;
+    background-color: var(--color-bg-lighter);
+    border-radius: 4px;
+    overflow: hidden;
+}
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    border-radius: 4px;
+}
+.badges-container h4 {
+    margin: var(--spacing-lg) 0 var(--spacing-sm);
+    color: var(--color-primary);
+}
+.badges-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: var(--spacing-md);
+}
+.badge {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+.badge.earned {
+    opacity: 1;
+}
+.badge.locked {
+    opacity: 0.5;
+}
+.badge-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--color-bg-lighter);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+.badge.earned .badge-icon {
+    background-color: var(--color-warning);
+    color: var(--color-bg);
+}
+.badge-info {
+    flex: 1;
+}
+.badge-info h5 {
+    margin-bottom: 0.2rem;
+}
+.badge-info p {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0.2rem;
+}
+.badge-date, .badge-progress {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+.privacy-options, .notification-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+.privacy-option, .notification-option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* 响应式调整 */
+@media (max-width: 992px) {
+    .profile-container {
+        flex-direction: column;
+    }
+    .profile-sidebar {
+        flex: none;
+        width: 100%;
+    }
+    .badges-list {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    .tab-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+}
+@media (max-width: 480px) {
+    .badges-list {
+        grid-template-columns: 1fr;
+    }
+}
